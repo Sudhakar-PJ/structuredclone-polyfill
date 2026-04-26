@@ -1,0 +1,37 @@
+{
+   "name": "structuredclone-polyfill-js",
+   "version": "1.0.0",
+   "description": "Spec-like structuredClone polyfill with binary support",
+   "type": "module",
+   "main": "dist/index.cjs",
+   "module": "dist/index.js",
+   "types": "dist/index.d.ts",
+   "exports": {
+      ".": {
+         "import": "./dist/index.js",
+         "require": "./dist/index.cjs"
+      }
+   },
+   "scripts": {
+      "build": "tsc",
+      "test": "vitest",
+      "prepublishOnly": "npm run build",
+      "bench": "npm run build && node bench/benchmark.mjs"
+   },
+   "keywords": [
+      "structuredclone",
+      "polyfill",
+      "deep-clone"
+   ],
+   "license": "MIT",
+   "files": [
+      "dist",
+      "README.md",
+      "LICENSE"
+   ],
+   "devDependencies": {
+      "@types/node": "^25.0.9",
+      "typescript": "^5.9.3",
+      "vitest": "^4.0.17"
+   }
+}
